@@ -1,0 +1,1 @@
+<!-- # Describe the app's purpose and core tech stack -->

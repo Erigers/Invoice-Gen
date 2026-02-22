@@ -1,0 +1,1 @@
+<!-- Define custom patterns, such as how you handle authentication or error states. -->

@@ -1,0 +1,8 @@
+# Nuxt 3/4 Project Rules
+- Use <script setup> and Composition API for all Vue components.
+- Follow Nuxt directory structure: components/, pages/, composables/, server/.
+- Use `useFetch` or `useAsyncData` for data fetching; use `$fetch` for client-side events.
+- Prioritize auto-imports (don't manually import components or composables).
+- Use TypeScript for all props and emits with descriptive naming.
+- Styling: Use Tailwind CSS classes exclusively; avoid scoped <style> blocks.
+- Server routes must be placed in the `server/api` directory.
